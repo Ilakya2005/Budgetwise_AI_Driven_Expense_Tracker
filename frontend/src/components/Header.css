@@ -1,0 +1,30 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: transparent;
+  padding-top: 40px;
+}
+
+.header-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+}
+
+.header-btn {
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  background: white;
+  color: #1152cb;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header-btn:hover {
+  background: #e6e6e6;
+}

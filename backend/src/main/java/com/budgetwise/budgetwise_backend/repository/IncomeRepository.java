@@ -1,0 +1,14 @@
+package com.budgetwise.budgetwise_backend.repository;
+
+import com.budgetwise.budgetwise_backend.entity.Income;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface IncomeRepository extends JpaRepository<Income, Long> {
+
+    List<Income> findByUserId(Long userId);
+
+    List<Income> findByUser_Email(String email);
+}
+
